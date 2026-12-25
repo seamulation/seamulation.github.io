@@ -1,2 +1,1 @@
-# seamulation.github.io
-People. Technology. Growth.
+# seamulation.github.io 
